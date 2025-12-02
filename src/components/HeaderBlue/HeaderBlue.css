@@ -1,0 +1,11 @@
+.header-blue {
+  background-color: #5bc0eb;
+  padding: 20px 0;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.header-blue .header-logo h2 {
+  margin: 0;
+}
+
